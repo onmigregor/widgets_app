@@ -1,10 +1,11 @@
-import 'dart:ui';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/config/menu/menu_items.dart';
 import 'package:go_router/go_router.dart';
 
 class HomeScreen extends StatelessWidget {
+
+  static const String routeName = 'home_screen';
+  
   const HomeScreen({super.key});
 
   @override
@@ -19,6 +20,8 @@ class HomeScreen extends StatelessWidget {
 }
 
 class _HomeView extends StatelessWidget {
+
+
   const _HomeView();
 
   @override

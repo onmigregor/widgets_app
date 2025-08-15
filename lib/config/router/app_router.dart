@@ -8,14 +8,17 @@ final appRouter = GoRouter(
   initialLocation: '/',
   routes: [
     GoRoute(
+      name: HomeScreen.routeName,
       path: '/',
       builder: (context, state) => const HomeScreen(),
     ),
     GoRoute(
+      name: ButtonsScreens.routeName,
       path: '/buttons',
       builder: (context, state) => const ButtonsScreens(),
     ),
     GoRoute(
+      name: CardsScreens.routeName, 
       path: '/cards',
       builder: (context, state) => const CardsScreens(),
     ),
