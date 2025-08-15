@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/config/themes/app_themes.dart';
+import 'package:flutter_application_1/presentation/screens/buttons/buttons_screens.dart';
+import 'package:flutter_application_1/presentation/screens/cards/cards_screens.dart';
 import 'package:flutter_application_1/presentation/screens/home_screen.dart';
 
 void main() {
@@ -14,7 +16,11 @@ class MainApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       theme: AppThemes(selectedTheme: 0).getTheme(),
-      home: const HomeScreen()
+      home: const HomeScreen(),
+      routes: {
+        '/buttons': (context) => const ButtonsScreens(),
+        '/cards': (context) => const CardsScreens(),
+      },
     );
   }
 }

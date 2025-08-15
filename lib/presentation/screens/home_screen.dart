@@ -1,5 +1,9 @@
+import 'dart:ui';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/config/menu/menu_items.dart';
+import 'package:flutter_application_1/presentation/screens/buttons/buttons_screens.dart';
+import 'package:flutter_application_1/presentation/screens/cards/cards_screens.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -46,7 +50,7 @@ class _CustomListTile extends StatelessWidget {
       title: Text(item.title),
       subtitle: Text(item.subTitle),
       onTap: () {
-        //TODO NAVEGAR A OTRAS PANTALLAS
+        Navigator.pushNamed(context, item.route);
       },
     );
   }
