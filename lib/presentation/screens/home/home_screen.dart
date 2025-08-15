@@ -2,8 +2,7 @@ import 'dart:ui';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/config/menu/menu_items.dart';
-import 'package:flutter_application_1/presentation/screens/buttons/buttons_screens.dart';
-import 'package:flutter_application_1/presentation/screens/cards/cards_screens.dart';
+import 'package:go_router/go_router.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -50,7 +49,8 @@ class _CustomListTile extends StatelessWidget {
       title: Text(item.title),
       subtitle: Text(item.subTitle),
       onTap: () {
-        Navigator.pushNamed(context, item.route);
+        //Navigator.pushNamed(context, item.route);
+        context.push(item.route);
       },
     );
   }
