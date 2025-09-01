@@ -33,4 +33,10 @@ const appMenuItems = <MenuItem>[
     route: '/progress',
     icon: Icons.refresh_rounded,
   ),
+  MenuItem(
+    title: 'Snackbars y dialogs',
+    subTitle: 'Indicadores de proceso',
+    route: '/snackbar',
+    icon: Icons.info_outline,
+  ),
 ];
