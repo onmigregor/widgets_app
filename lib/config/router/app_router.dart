@@ -22,5 +22,10 @@ final appRouter = GoRouter(
       path: '/cards',
       builder: (context, state) => const CardsScreens(),
     ),
+    GoRoute(
+      name: ProgressScreen.routeName,
+      path: '/progress',
+      builder: (context, state) => const ProgressScreen(),
+    ),
   ],
 );
