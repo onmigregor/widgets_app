@@ -45,4 +45,10 @@ const appMenuItems = <MenuItem>[
     route: '/animated',
     icon: Icons.check_box_outline_blank,
   ),
+  MenuItem(
+    title: 'UI Controls',
+    subTitle: 'Controles de Flutter',
+    route: '/ui-controls',
+    icon: Icons.car_rental,
+  ),
 ];
