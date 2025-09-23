@@ -56,7 +56,7 @@ void openDialog(BuildContext context) {
             FilledButton(onPressed: () {
               showAboutDialog(context: context,
               children: [
-                Text('Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.')
+                Text('Loressm ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.')
               ]);
             }, child: Text('Licencias usadas')),
             SizedBox(height: 16),
