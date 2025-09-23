@@ -57,4 +57,10 @@ const appMenuItems = <MenuItem>[
     route: '/app-tutorial',
     icon: Icons.play_circle_outline,
   ),
+  MenuItem(
+    title: 'Infinite Scroll & Pull to refresh',
+    subTitle: 'Listas infinitas y pull to refresh',
+    route: '/infinite-scroll',
+    icon: Icons.list,
+  ),
 ];

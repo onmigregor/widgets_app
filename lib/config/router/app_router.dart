@@ -47,5 +47,10 @@ final appRouter = GoRouter(
       path: '/app-tutorial',
       builder: (context, state) => const AppTutorialScreen(),
     ),
+    GoRoute(
+      name: InfiniteScrollScreen.routeName,
+      path: '/infinite-scroll',
+      builder: (context, state) => const InfiniteScrollScreen(),
+    ),
   ],
 );
