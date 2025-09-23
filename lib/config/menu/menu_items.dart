@@ -39,4 +39,10 @@ const appMenuItems = <MenuItem>[
     route: '/snackbar',
     icon: Icons.info_outline,
   ),
+  MenuItem(
+    title: 'Animated containers',
+    subTitle: 'Contenedores animados en Flutter',
+    route: '/animated',
+    icon: Icons.check_box_outline_blank,
+  ),
 ];

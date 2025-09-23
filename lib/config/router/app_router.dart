@@ -28,12 +28,14 @@ final appRouter = GoRouter(
       builder: (context, state) => const ProgressScreen(),
     ),
     GoRoute(
-      path: '/progress',
-      builder: (context, state) => const ProgressScreen(),
-    ),
-    GoRoute(
+      name: SnackbarScreen.routeName,
       path: '/snackbar',
       builder: (context, state) => const SnackbarScreen(),
-    )
+    ),
+    GoRoute(
+      name: AnimatedScreen.routeName,
+      path: '/animated',
+      builder: (context, state) => const AnimatedScreen(),
+    ),
   ],
 );
