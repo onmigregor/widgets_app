@@ -7,3 +7,4 @@ export 'package:flutter_application_1/presentation/screens/infinite_scroll/infin
 export 'package:flutter_application_1/presentation/screens/progress/progress_screen.dart';
 export 'package:flutter_application_1/presentation/screens/snackbar/snackbar_screen.dart';
 export 'package:flutter_application_1/presentation/screens/ui_controls/ui_controls_screen.dart';
+export 'package:flutter_application_1/presentation/screens/counter/counter_screen.dart';

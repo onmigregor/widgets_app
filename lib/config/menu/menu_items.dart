@@ -63,4 +63,10 @@ const appMenuItems = <MenuItem>[
     route: '/infinite-scroll',
     icon: Icons.list,
   ),
+  MenuItem(
+    title: 'Counter Screen',
+    subTitle: 'Contador con Riverpod',
+    route: '/counter-screen',
+    icon: Icons.numbers,
+  ),
 ];
