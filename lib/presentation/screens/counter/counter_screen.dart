@@ -1,32 +1,42 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-class CounterScreen extends StatefulWidget {
+import '../../providers/counter_provider.dart';
+import '../../providers/theme_provider.dart';
+
+// ignore: use_key_in_widget_constructors
+
+class CounterScreen extends ConsumerWidget {
+  static const String routeName = 'counter-screen';
+
   const CounterScreen({super.key});
-  static const routeName = 'counter_screen';
-
   @override
-  State<CounterScreen> createState() => _CounterScreenState();
-}
+  
+  Widget build(BuildContext context, WidgetRef ref) {
+    final int clicksCounter = ref.watch(counterProvider);
+    final bool isDarkModeEnabled = ref.watch(isDarkModeProvider);
 
-class _CounterScreenState extends State<CounterScreen> {
-  int _counter = 0;
-
-  @override
-  Widget build(BuildContext context) {
     return Scaffold(
       floatingActionButton: FloatingActionButton(
         onPressed: () {
-          setState(() {
-            // Incrementa el contador
-            _counter++;
-          });
+          ref.read(counterProvider.notifier).state++;
         },
         child: const Icon(Icons.add),
       ),
-      appBar: AppBar(title: const Text('Counter Screen')),
+      appBar: AppBar(
+        title: const Text('Counter Screen'),
+        actions: [
+          IconButton(
+            icon: Icon(isDarkModeEnabled ? Icons.dark_mode : Icons.light_mode),
+            onPressed: () {
+              ref.read(isDarkModeProvider.notifier).state = !isDarkModeEnabled;
+            },
+          ),
+        ],
+      ),
       body: Center(
-        child: Text('Valor del contador: $_counter', style: Theme.of(context).textTheme.titleLarge),
+        child: Text('Valor del contador: $clicksCounter', style: Theme.of(context).textTheme.titleLarge),
       ),
     );
-  }
+}
 }

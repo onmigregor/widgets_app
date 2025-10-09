@@ -55,7 +55,11 @@ final appRouter = GoRouter(
     GoRoute(
       name: CounterScreen.routeName,
       path: '/counter-screen',
-      builder: (context, state) => const CounterScreen(),
+      builder: (context, state) => CounterScreen(),
+    ),
+    GoRoute(path:'/theme-changer', 
+      name: ThemeChangerScreen.routeName,
+      builder: (context, state) => const ThemeChangerScreen(),
     ),
   ],
 );

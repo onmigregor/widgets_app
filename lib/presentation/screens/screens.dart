@@ -8,3 +8,4 @@ export 'package:flutter_application_1/presentation/screens/progress/progress_scr
 export 'package:flutter_application_1/presentation/screens/snackbar/snackbar_screen.dart';
 export 'package:flutter_application_1/presentation/screens/ui_controls/ui_controls_screen.dart';
 export 'package:flutter_application_1/presentation/screens/counter/counter_screen.dart';
+export 'package:flutter_application_1/presentation/screens/theme_changer/theme_changer.dart';

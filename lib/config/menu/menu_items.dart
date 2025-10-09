@@ -69,4 +69,10 @@ const appMenuItems = <MenuItem>[
     route: '/counter-screen',
     icon: Icons.numbers,
   ),
+  MenuItem(
+    title: 'Theme Changer',
+    subTitle: 'Cambiar tema de la app',
+    route: '/theme-changer',
+    icon: Icons.color_lens_outlined,
+  ),
 ];

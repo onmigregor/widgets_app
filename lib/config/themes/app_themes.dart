@@ -25,20 +25,25 @@ const colorList = <Color>[
 class AppThemes {
 
   final int selectedTheme;
+  final bool isDarkMode;
 
   AppThemes({
-    required this.selectedTheme
+    required this.selectedTheme,
+    this.isDarkMode = false,
   }):assert(selectedTheme >= 0 && selectedTheme < colorList.length, 'Color index out of range it is $selectedTheme');
 
   ThemeData getTheme() {
+    final brightness = isDarkMode ? Brightness.dark : Brightness.light;
     return ThemeData(
       useMaterial3: true,
+      brightness: brightness,
       colorScheme: ColorScheme.fromSeed(
-        seedColor: colorList[selectedTheme]
+        seedColor: colorList[selectedTheme],
+        brightness: brightness,
       ),
-      appBarTheme: AppBarTheme(
-        centerTitle: false
-      )
+      appBarTheme: const AppBarTheme(
+        centerTitle: false,
+      ),
     );
   }
 }
