@@ -6,4 +6,24 @@ final isDarkModeProvider = StateProvider<bool>((ref) => false);
 
 final colorListProvider = Provider((ref) => colorList);
 
-final selectedColorProvider = StateProvider<int>((ref) => 0); 
+final selectedColorProvider = StateNotifierProvider<ThemeNotifier, AppThemes>(
+  (ref) => ThemeNotifier(),
+);
+
+final themeNotifierProvider = StateNotifierProvider<ThemeNotifier, AppThemes>(
+  (ref) => ThemeNotifier(),
+);
+
+class ThemeNotifier extends StateNotifier<AppThemes> {
+  ThemeNotifier()
+      : super(AppThemes());
+
+  void toggleDarkMode() {
+    state = state.copyWith(isDarkMode: !state.isDarkMode);
+  }
+
+  void changeColor(int selectedColor) {
+    state = state.copyWith(selectedTheme: selectedColor);
+  }
+}
+  

@@ -28,7 +28,7 @@ class AppThemes {
   final bool isDarkMode;
 
   AppThemes({
-    required this.selectedTheme,
+    this.selectedTheme = 0,
     this.isDarkMode = false,
   }):assert(selectedTheme >= 0 && selectedTheme < colorList.length, 'Color index out of range it is $selectedTheme');
 
@@ -44,6 +44,17 @@ class AppThemes {
       appBarTheme: const AppBarTheme(
         centerTitle: false,
       ),
+    );
+  }
+
+  
+  AppThemes copyWith({
+    int? selectedTheme,
+    bool? isDarkMode,
+  }) {
+    return AppThemes(
+      selectedTheme: selectedTheme ?? this.selectedTheme,
+      isDarkMode: isDarkMode ?? this.isDarkMode,
     );
   }
 }

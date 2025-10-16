@@ -16,14 +16,15 @@ class MainApp extends ConsumerWidget {
   const MainApp({super.key});
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final bool isDarkMode = ref.watch(isDarkModeProvider);
-    final int selectedColor = ref.watch(selectedColorProvider); 
+    //final bool isDarkMode = ref.watch(isDarkModeProvider);
+    //final int selectedColor = ref.watch(selectedColorProvider); 
+    final AppThemes appThemes = ref.watch(themeNotifierProvider);
+
     return MaterialApp.router(
       title: 'Widgets App',
       routerConfig: appRouter,
       debugShowCheckedModeBanner: false,
-      theme: AppThemes(selectedTheme: selectedColor, isDarkMode:isDarkMode).getTheme(),
-
+      theme: appThemes.getTheme(),
     );
   }
 }
